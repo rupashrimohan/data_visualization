@@ -1,29 +1,37 @@
-# Data Visualization
+# Python Data Visualization & API Analytics Suite
 
-In the data visualization project, I have learned how to generate data using Matplotlib and Plotly. 
+A collection of Python data pipelines and interactive visualizations built with **Matplotlib**, **Plotly**, and **REST APIs**. This repository demonstrates automated data ingestion from live web APIs and public geospatial/climate datasets (USGS, NOAA), paired with unit testing via **Pytest**.
 
-Also, learned how to access data from online sources and feed it into a visualization package to create plots of weather data and a map of global earthquake activity.
+## Sample Visualizations
 
-Finally to automatically download and visualize data and learning to make visualzations allows to explore the field of data science.
+![Global Earthquake Activity Map](images/eq_map.png)
+![Most-Starred Python Projects on GitHub](images/github_api_chart.png)
+
+## Tech Stack
+* **Languages & Libraries:** Python, Matplotlib, Plotly, Requests
+* **Data Formats:** CSV, GeoJSON, JSON (REST APIs)
+* **Testing:** Pytest
 
 ## Project Structure
-### Web APIs
-* **`api/`** — Live REST API integrations (GitHub & Hacker News) + Pytest 
 
-### Data Visualization & Charts
-* **`squares_pyplot/`** — Basic mathematical plotting and square number progressions
-* **`prcp_pyplot/`** — Precipitation data visualization using Matplotlib
-* **`random_walk_pyplot/`** — Visualizing 2D stochastic random walks with Matplotlib
+### Live Web APIs
+* **`api/`** — Automated data ingestion and visualization from the GitHub and Hacker News REST APIs, including error handling and Pytest test coverage.
 
-### Maps & Global Data
-* **`eq_data/`** — Global earthquake activity mapped from GeoJSON datasets
-* **`world_fires/`** — Visualizing global wildfire activity and brightness using Plotly scatter maps
-* **`weather_data_alaska/`** — High/low temperature trends from Sitka, Alaska NOAA datasets
-* **`weather_data_california/`** — Precipitation and weather patterns from Death Valley, California NOAA datasets
+### Geospatial & Climate Data
+* **`eq_data/`** — Global earthquake activity mapped from USGS GeoJSON datasets using Plotly.
+* **`world_fires/`** — Global wildfire activity and brightness mapped via Plotly scatter geo charts.
+* **`weather_data_alaska/`** — High/low temperature trend analysis from Sitka, AK NOAA CSV datasets.
+* **`weather_data_california/`** — Precipitation and climate pattern visualization from Death Valley, CA NOAA datasets.
 
-### Simulations
-* **`dice_plotly/`** — Probability simulations rolling multi-sided dice (D6, D10)
+### Statistical Plots & Simulations
+* **`dice_plotly/`** — Probability distribution simulations for multi-sided dice (D6, D10) rendered in Plotly.
+* **`random_walk_pyplot/`** — 2D stochastic random walk visualizations built with Matplotlib.
+* **`prcp_pyplot/`** — Precipitation data plotting with Matplotlib.
+* **`squares_pyplot/`** — Mathematical progression plotting fundamentals.
 
 ## Installation and Setup
-To run this project locally, install the packages via 
+To run this project locally, install the required packages:
+
+```bash
 pip install -r requirements.txt
+```
